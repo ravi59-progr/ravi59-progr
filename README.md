@@ -31,6 +31,7 @@ I enjoy bringing ideas to life through code. Right now I’m learning how the se
 ![3D contributions](./profile-3d-contrib/profile-night-view.svg)
 
 ## 📫 Connect
+![Contact Ravi Kumhar](./contact.svg)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ravi-kumhar-a197a0284/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raviprajapati50501@gmail.com)
 
