@@ -1,5 +1,9 @@
 ![Ravi Kumhar, aspiring software developer learning Python backend](./hero.svg)
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFD166&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Learning+Python+Backend;Build%2C+Learn%2C+Level+Up" alt="Typing animation">
+</p>
+
 ## 👋 About me
 I’m Ravi, an **aspiring software developer** focused on **Python backend development**. I’m a 2nd-year B.Tech Cyber Security student at **Shah and Anchor Kutchhi Engineering College**, Mumbai (2025–2029).
 
