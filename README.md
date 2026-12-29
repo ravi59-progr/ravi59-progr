@@ -34,6 +34,9 @@ I enjoy bringing ideas to life through code. Right now I’m learning how the se
 ## 🏙 My contribution city
 ![3D contributions](./profile-3d-contrib/profile-night-view.svg)
 
+## 🐍 Contribution snake
+![Snake animation](https://raw.githubusercontent.com/ravi59-progr/ravi59-progr/output/snake.svg)
+
 ## 📫 Connect
 ![Contact Ravi Kumhar](./contact.svg)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ravi-kumhar-a197a0284/)
